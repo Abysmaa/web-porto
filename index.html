@@ -170,6 +170,26 @@
         <p>Repository ini berisi dokumentasi dan wireframe; source aplikasi belum tersedia.</p>
         <p><a href="https://github.com/Abysmaa/ticketing-voting" target="_blank" rel="noopener noreferrer">Lihat spesifikasi dan dokumentasi GitHub</a></p></div>
     </details>
+    <details data-tags="web">
+      <summary><span class="t">Sistem Persediaan dan Permintaan Material</span><span class="tag">Web</span><span class="r">Aplikasi manajemen stok bahan baku dan permintaan material manufaktur dengan ASP.NET Core MVC dan SQL Server.</span></summary>
+      <div class="body">
+        <ul>
+          <li>Dibangun dengan ASP.NET Core MVC (.NET 8, C#), Entity Framework Core 8, SQL Server (serta SQLite untuk mode demo), dan ClosedXML untuk ekspor laporan mutasi stok ke Excel (<code>.xlsx</code>).</li>
+          <li>Menggunakan ASP.NET Core Identity dengan 4 peran (<code>Admin</code>, <code>Gudang</code>, <code>Produksi</code>, <code>Manajer</code>), pemisahan tugas (<em>Segregation of Duties</em>), penguncian akun setelah 5x gagal login, dan transaksi database atomik untuk mencegah stok negatif.</li>
+          <li>Dilengkapi antarmuka <em>Industrial Blueprint</em>, visualisasi tangki stok dengan garis batas minimum, grafik saldo stok SVG, skrip objek SQL Server (<code>vw_StockSummary</code>, <code>sp_MonthlyMovement</code>, <code>sp_FulfillRequest</code>), serta 11 pengujian otomatis xUnit yang seluruhnya lulus.</li>
+        </ul>
+        <p>Proyek ini merupakan sistem simulasi studi kasus manufaktur komponen karet dengan data dummy. Dokumentasi visual berikut diambil dari tangkapan layar aplikasi.</p>
+        <div class="experience-gallery" aria-label="Dokumentasi Sistem Persediaan dan Permintaan Material">
+          <figure><button class="experience-gallery__zoom" type="button" aria-label="Perbesar dokumentasi halaman login Gerbang Shift"><img src="assets/persediaan-material/01-login-gerbang-shift.png" alt="Halaman login Gerbang Shift Sistem Persediaan dan Permintaan Material" width="1280" height="860" loading="lazy" decoding="async"><span class="experience-gallery__zoom-hint" aria-hidden="true">Perbesar</span></button><figcaption>Gerbang Shift · halaman login &amp; akun demo</figcaption></figure>
+          <figure><button class="experience-gallery__zoom" type="button" aria-label="Perbesar dokumentasi halaman Stok Tangki dan Antrean"><img src="assets/persediaan-material/02-stok-tangki-antrean.png" alt="Visualisasi tangki stok dengan garis batas minimum dan antrean pemenuhan" width="1280" height="860" loading="lazy" decoding="async"><span class="experience-gallery__zoom-hint" aria-hidden="true">Perbesar</span></button><figcaption>Stok Gudang · tangki stok &amp; antrean pemenuhan</figcaption></figure>
+          <figure><button class="experience-gallery__zoom" type="button" aria-label="Perbesar dokumentasi halaman Permintaan Baru"><img src="assets/persediaan-material/03-permintaan-baru.png" alt="Formulir permintaan material baru dengan hint stok tersedia" width="1280" height="860" loading="lazy" decoding="async"><span class="experience-gallery__zoom-hint" aria-hidden="true">Perbesar</span></button><figcaption>Permintaan Baru · form produksi &amp; hint stok</figcaption></figure>
+          <figure><button class="experience-gallery__zoom" type="button" aria-label="Perbesar dokumentasi halaman Antrean Persetujuan"><img src="assets/persediaan-material/04-antrean-persetujuan.png" alt="Antrean persetujuan manajer dengan indikator kecukupan stok" width="1280" height="860" loading="lazy" decoding="async"><span class="experience-gallery__zoom-hint" aria-hidden="true">Perbesar</span></button><figcaption>Persetujuan · antrean manajer &amp; cek kecukupan</figcaption></figure>
+          <figure><button class="experience-gallery__zoom" type="button" aria-label="Perbesar dokumentasi halaman Catat Penerimaan"><img src="assets/persediaan-material/05-catat-penerimaan.png" alt="Halaman catat penerimaan gudang dengan pratinjau penambahan stok" width="1280" height="860" loading="lazy" decoding="async"><span class="experience-gallery__zoom-hint" aria-hidden="true">Perbesar</span></button><figcaption>Penerimaan · pratinjau penambahan stok gudang</figcaption></figure>
+          <figure><button class="experience-gallery__zoom" type="button" aria-label="Perbesar dokumentasi halaman Laporan Jejak Stok"><img src="assets/persediaan-material/06-laporan-jejak-stok.png" alt="Laporan jejak stok dengan grafik SVG dan tombol ekspor Excel" width="1280" height="860" loading="lazy" decoding="async"><span class="experience-gallery__zoom-hint" aria-hidden="true">Perbesar</span></button><figcaption>Laporan · grafik jejak stok &amp; ekspor Excel</figcaption></figure>
+        </div>
+        <p><a href="https://github.com/Abysmaa/Persediaan-Material" target="_blank" rel="noopener noreferrer">Lihat repository dan dokumentasi GitHub</a></p>
+      </div>
+    </details>
   </div>
 </section>
 

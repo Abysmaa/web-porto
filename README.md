@@ -6,7 +6,7 @@ Website portofolio responsif Muhammad Abiyu Bisma, berisi proyek, pengalaman, ke
 
 - Tema terang/gelap, layout responsif, animasi latar, dan interaksi 3D.
 - Daftar proyek dengan filter, pratinjau visualisasi, showcase website Six Monkeys Studio beserta hasil map Roblox, dan laporan audit keamanan Dyacara di GitHub.
-- Galeri dokumentasi Event Lari/Marshall, website Dyacara dari versi lokal, dan Six Monkey Studio yang bisa diperbesar.
+- Galeri dokumentasi Event Lari/Marshall, website Dyacara dari versi lokal, Sistem Persediaan dan Permintaan Material, dan Six Monkey Studio yang bisa diperbesar.
 - Asisten AI Abigeil berbasis Gemini dengan konteks percakapan dan fakta pribadi yang disetujui.
 - Tautan Instagram, GitHub, email, serta unduhan resume.
 - Mendukung preferensi reduced motion.
@@ -38,6 +38,7 @@ assets/
   Resume_Abiyu.pdf
   event-lari/
   game-dev/
+  persediaan-material/
 ```
 
 ## Mengaktifkan chat AI
