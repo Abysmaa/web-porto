@@ -129,46 +129,26 @@
         </div>
       </div>
     </details>
-    <details data-tags="sec">
-      <summary><span class="t">Uji keamanan Dyacara dan lab OWASP</span><span class="tag">Keamanan</span><span class="r">Audit selesai: 6 temuan didokumentasikan dan 47 tes otomatis lulus.</span></summary>
+    <details data-tags="web">
+      <summary><span class="t">Website Ikatan Marshall Indonesia</span><span class="tag">Web</span><span class="r">Company profile resmi IMI dengan konten publik dinamis, panel admin Filament 5, dan permintaan dukungan marshal terintegrasi WhatsApp.</span></summary>
       <div class="body">
         <ul>
-          <li>Melakukan white-box code review pada 67 route, verifikasi manual mengacu OWASP Top 10, dan automated regression testing.</li>
-          <li>Mendokumentasikan 6 temuan; 4 diperbaiki dan diuji ulang, sementara 2 ditindaklanjuti dengan catatan hardening dan checklist deployment.</li>
-          <li>Seluruh 47 tes otomatis lulus dengan 160 assertions. Pengujian dilakukan pada salinan lokal milik sendiri dan lab yang sah.</li>
+          <li>Dikembangkan dengan Laravel 13, PHP 8.3+, Blade Templates, dan panel admin Filament 5 untuk mengelola layanan, area jangkauan, perlengkapan, event, partner, galeri, pengaturan, dan pesan masuk.</li>
+          <li>Halaman publik dinamis mencakup Beranda, Tentang Kami, Layanan, Perlengkapan, Event, Galeri, dan Kontak dengan detail berbasis slug serta <code>sitemap.xml</code> dinamis.</li>
+          <li>Formulir permintaan dukungan marshal menyimpan data lead dengan persetujuan pengguna dan meneruskan pesan ke WhatsApp IMI, dengan akses panel admin khusus role admin.</li>
         </ul>
-        <p>
-          <a href="https://github.com/Abysmaa/dyacara-security-audit" target="_blank" rel="noopener noreferrer">Repository dokumentasi audit</a> ·
-          <a href="https://github.com/Abysmaa/dyacara-security-audit/blob/main/docs/LAPORAN-KEAMANAN-DYACARA.pdf" target="_blank" rel="noopener noreferrer">Laporan lengkap (PDF)</a> ·
-          <a href="https://github.com/Abysmaa/dyacara-security-audit/blob/main/DEPLOYMENT-CHECKLIST.md" target="_blank" rel="noopener noreferrer">Checklist deployment</a>
-        </p>
+        <p>Dokumentasi visual berikut diambil dari tangkapan layar halaman publik dan panel admin website Ikatan Marshall Indonesia.</p>
+        <div class="experience-gallery" aria-label="Dokumentasi website Ikatan Marshall Indonesia">
+          <figure><button class="experience-gallery__zoom" type="button" aria-label="Perbesar dokumentasi beranda Ikatan Marshall Indonesia"><img src="assets/ikatan-marshall/home.png" alt="Tangkapan layar beranda website Ikatan Marshall Indonesia" width="1440" height="900" loading="lazy" decoding="async"><span class="experience-gallery__zoom-hint" aria-hidden="true">Perbesar</span></button><figcaption>Beranda · tampilan utama website IMI</figcaption></figure>
+          <figure><button class="experience-gallery__zoom" type="button" aria-label="Perbesar dokumentasi beranda penuh Ikatan Marshall Indonesia"><img src="assets/ikatan-marshall/home-full.png" alt="Tangkapan layar penuh beranda website Ikatan Marshall Indonesia dari hero hingga kontak" width="1440" height="3400" loading="lazy" decoding="async"><span class="experience-gallery__zoom-hint" aria-hidden="true">Perbesar</span></button><figcaption>Beranda penuh · hero, layanan, perlengkapan &amp; CTA</figcaption></figure>
+          <figure><button class="experience-gallery__zoom" type="button" aria-label="Perbesar dokumentasi halaman Tentang Kami IMI"><img src="assets/ikatan-marshall/about.png" alt="Tangkapan layar halaman Tentang Kami website Ikatan Marshall Indonesia" width="1440" height="900" loading="lazy" decoding="async"><span class="experience-gallery__zoom-hint" aria-hidden="true">Perbesar</span></button><figcaption>Tentang Kami · profil Ikatan Marshall Indonesia</figcaption></figure>
+          <figure><button class="experience-gallery__zoom" type="button" aria-label="Perbesar dokumentasi halaman Layanan IMI"><img src="assets/ikatan-marshall/services.png" alt="Tangkapan layar halaman Layanan marshal website Ikatan Marshall Indonesia" width="1440" height="900" loading="lazy" decoding="async"><span class="experience-gallery__zoom-hint" aria-hidden="true">Perbesar</span></button><figcaption>Layanan · daftar layanan dukungan marshal</figcaption></figure>
+          <figure><button class="experience-gallery__zoom" type="button" aria-label="Perbesar dokumentasi halaman Perlengkapan IMI"><img src="assets/ikatan-marshall/equipment.png" alt="Tangkapan layar halaman Perlengkapan event website Ikatan Marshall Indonesia" width="1440" height="900" loading="lazy" decoding="async"><span class="experience-gallery__zoom-hint" aria-hidden="true">Perbesar</span></button><figcaption>Perlengkapan · katalog unit &amp; ketersediaan</figcaption></figure>
+          <figure><button class="experience-gallery__zoom" type="button" aria-label="Perbesar dokumentasi halaman Kontak IMI"><img src="assets/ikatan-marshall/contact.png" alt="Tangkapan layar halaman Kontak dan formulir permintaan marshal IMI" width="1440" height="900" loading="lazy" decoding="async"><span class="experience-gallery__zoom-hint" aria-hidden="true">Perbesar</span></button><figcaption>Kontak · form permintaan marshal &amp; WhatsApp</figcaption></figure>
+          <figure><button class="experience-gallery__zoom" type="button" aria-label="Perbesar dokumentasi login panel admin IMI"><img src="assets/ikatan-marshall/admin-login.png" alt="Tangkapan layar halaman login panel admin Filament 5 website Ikatan Marshall Indonesia" width="1440" height="900" loading="lazy" decoding="async"><span class="experience-gallery__zoom-hint" aria-hidden="true">Perbesar</span></button><figcaption>Panel Admin · login CMS Filament 5</figcaption></figure>
+        </div>
+        <p><a href="https://github.com/Abysmaa/ikatan-marshall-indonesia-web" target="_blank" rel="noopener noreferrer">Lihat repository dan dokumentasi GitHub</a></p>
       </div>
-    </details>
-    <details data-tags="sec">
-      <summary><span class="t">Cybersec Journey Tracker</span><span class="tag">Keamanan</span><span class="r">Aplikasi untuk merencanakan dan mencatat progres belajar cybersecurity selama 52 minggu.<span class="wip">sedang dikerjakan</span></span></summary>
-      <div class="body"><ul>
-        <li>Dibuat dengan Streamlit dan SQLite, dengan halaman dashboard, log harian, materi, praktik/lab, jadwal, dan personal best.</li>
-        <li>Mendukung impor workbook, ekspor CSV/Excel, autentikasi Google, serta panduan konfigurasi dan pencadangan data.</li>
-        <li>README memuat fitur, langkah menjalankan lokal, pengaturan deployment, dan petunjuk pemecahan masalah.</li></ul>
-        <p>Demo aplikasi memerlukan akun Google yang sudah diberi akses oleh pemilik.</p>
-        <p><a href="https://cybersec-journey.streamlit.app/" target="_blank" rel="noopener noreferrer">Cybersec Journey Tracker · Streamlit</a> · <a href="https://github.com/Abysmaa/cybersec-journey" target="_blank" rel="noopener noreferrer">Dokumentasi dan source code di GitHub</a></p></div>
-    </details>
-    <details data-tags="web">
-      <summary><span class="t">Website Ikatan Marshall Indonesia</span><span class="tag">Web</span><span class="r">Company profile dinamis dengan panel admin untuk mengelola konten dan permintaan dukungan marshal.</span></summary>
-      <div class="body"><ul>
-        <li>Dikembangkan dengan Laravel 13 dan Filament 5; panel admin mengelola layanan, area layanan, perlengkapan, event, galeri, dan pesan masuk.</li>
-        <li>Fitur publik mencakup halaman responsif, detail berbasis slug, sitemap dinamis, metadata, serta formulir kontak dengan persetujuan penyimpanan.</li>
-        <li>README menjelaskan setup Windows/macOS/Linux, struktur aplikasi, database, route, privasi, dan checklist produksi.</li></ul>
-        <p><a href="https://github.com/Abysmaa/ikatan-marshall-indonesia-web" target="_blank" rel="noopener noreferrer">Lihat repository dan dokumentasi GitHub</a></p></div>
-    </details>
-    <details data-tags="web">
-      <summary><span class="t">Dokumentasi platform Ticketing SaaS</span><span class="tag">Web</span><span class="r">Rancangan produk ticketing dan registrasi event untuk organizer, attendee, petugas gate, dan admin.</span></summary>
-      <div class="body"><ul>
-        <li>Dokumentasi mencakup spesifikasi produk, kebutuhan tiap peran, user flow, roadmap, dan spesifikasi teknis.</li>
-        <li>Meliputi kontrak API, model data relasional, arsitektur, threat model, ADR, serta wireframe puluhan layar.</li>
-        <li>README memberi peta dokumen, urutan membacanya, dan keputusan produk yang masih perlu direkonsiliasi.</li></ul>
-        <p>Repository ini berisi dokumentasi dan wireframe; source aplikasi belum tersedia.</p>
-        <p><a href="https://github.com/Abysmaa/ticketing-voting" target="_blank" rel="noopener noreferrer">Lihat spesifikasi dan dokumentasi GitHub</a></p></div>
     </details>
     <details data-tags="web">
       <summary><span class="t">Sistem Persediaan dan Permintaan Material</span><span class="tag">Web</span><span class="r">Aplikasi manajemen stok bahan baku dan permintaan material manufaktur dengan ASP.NET Core MVC dan SQL Server.</span></summary>
@@ -188,6 +168,45 @@
           <figure><button class="experience-gallery__zoom" type="button" aria-label="Perbesar dokumentasi halaman Laporan Jejak Stok"><img src="assets/persediaan-material/06-laporan-jejak-stok.png" alt="Laporan jejak stok dengan grafik SVG dan tombol ekspor Excel" width="1280" height="860" loading="lazy" decoding="async"><span class="experience-gallery__zoom-hint" aria-hidden="true">Perbesar</span></button><figcaption>Laporan · grafik jejak stok &amp; ekspor Excel</figcaption></figure>
         </div>
         <p><a href="https://github.com/Abysmaa/Persediaan-Material" target="_blank" rel="noopener noreferrer">Lihat repository dan dokumentasi GitHub</a></p>
+      </div>
+    </details>
+    <details data-tags="web">
+      <summary><span class="t">Dokumentasi platform Ticketing SaaS</span><span class="tag">Web</span><span class="r">Rancangan produk ticketing dan registrasi event untuk organizer, attendee, petugas gate, dan admin.</span></summary>
+      <div class="body">
+        <ul>
+          <li>Dokumentasi mencakup spesifikasi produk, kebutuhan tiap peran, user flow, roadmap, dan spesifikasi teknis.</li>
+          <li>Meliputi kontrak API, model data relasional, arsitektur, threat model, ADR, serta wireframe puluhan layar.</li>
+          <li>README memberi peta dokumen, urutan membacanya, dan keputusan produk yang masih perlu direkonsiliasi.</li>
+        </ul>
+        <p>Repository ini berisi dokumentasi dan wireframe; source aplikasi belum tersedia.</p>
+        <p><a href="https://github.com/Abysmaa/ticketing-voting" target="_blank" rel="noopener noreferrer">Lihat spesifikasi dan dokumentasi GitHub</a></p>
+      </div>
+    </details>
+    <details data-tags="sec">
+      <summary><span class="t">Uji keamanan Dyacara dan lab OWASP</span><span class="tag">Keamanan</span><span class="r">Audit selesai: 6 temuan didokumentasikan dan 47 tes otomatis lulus.</span></summary>
+      <div class="body">
+        <ul>
+          <li>Melakukan white-box code review pada 67 route, verifikasi manual mengacu OWASP Top 10, dan automated regression testing.</li>
+          <li>Mendokumentasikan 6 temuan; 4 diperbaiki dan diuji ulang, sementara 2 ditindaklanjuti dengan catatan hardening dan checklist deployment.</li>
+          <li>Seluruh 47 tes otomatis lulus dengan 160 assertions. Pengujian dilakukan pada salinan lokal milik sendiri dan lab yang sah.</li>
+        </ul>
+        <p>
+          <a href="https://github.com/Abysmaa/dyacara-security-audit" target="_blank" rel="noopener noreferrer">Repository dokumentasi audit</a> ·
+          <a href="https://github.com/Abysmaa/dyacara-security-audit/blob/main/docs/LAPORAN-KEAMANAN-DYACARA.pdf" target="_blank" rel="noopener noreferrer">Laporan lengkap (PDF)</a> ·
+          <a href="https://github.com/Abysmaa/dyacara-security-audit/blob/main/DEPLOYMENT-CHECKLIST.md" target="_blank" rel="noopener noreferrer">Checklist deployment</a>
+        </p>
+      </div>
+    </details>
+    <details data-tags="sec">
+      <summary><span class="t">Cybersec Journey Tracker</span><span class="tag">Keamanan</span><span class="r">Aplikasi untuk merencanakan dan mencatat progres belajar cybersecurity selama 52 minggu.<span class="wip">sedang dikerjakan</span></span></summary>
+      <div class="body">
+        <ul>
+          <li>Dibuat dengan Streamlit dan SQLite, dengan halaman dashboard, log harian, materi, praktik/lab, jadwal, dan personal best.</li>
+          <li>Mendukung impor workbook, ekspor CSV/Excel, autentikasi Google, serta panduan konfigurasi dan pencadangan data.</li>
+          <li>README memuat fitur, langkah menjalankan lokal, pengaturan deployment, dan petunjuk pemecahan masalah.</li>
+        </ul>
+        <p>Demo aplikasi memerlukan akun Google yang sudah diberi akses oleh pemilik.</p>
+        <p><a href="https://cybersec-journey.streamlit.app/" target="_blank" rel="noopener noreferrer">Cybersec Journey Tracker · Streamlit</a> · <a href="https://github.com/Abysmaa/cybersec-journey" target="_blank" rel="noopener noreferrer">Dokumentasi dan source code di GitHub</a></p>
       </div>
     </details>
   </div>
