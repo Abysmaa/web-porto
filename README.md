@@ -1,6 +1,6 @@
 # Portofolio Abiyu Bisma
 
-Website portofolio responsif Muhammad Abiyu Bisma, berisi proyek, pengalaman, keahlian, dan kontak.
+Website portofolio responsif Muhammad Abiyu Bisma untuk peluang Junior Data Analyst, BI Analyst, dan Reporting Analyst. Studi kasus data menjadi tampilan awal; proyek web, sistem, dan keamanan tetap tersedia melalui filter.
 
 ## Fitur
 
@@ -8,8 +8,13 @@ Website portofolio responsif Muhammad Abiyu Bisma, berisi proyek, pengalaman, ke
 - Daftar proyek dengan filter, pratinjau visualisasi, showcase website Six Monkeys Studio beserta hasil map Roblox, dan laporan audit keamanan Dyacara di GitHub.
 - Galeri dokumentasi Event Lari/Marshall, website Dyacara dari versi lokal, Sistem Persediaan dan Permintaan Material, dan Six Monkey Studio yang bisa diperbesar.
 - Asisten AI Abigeil berbasis Gemini dengan konteks percakapan dan fakta pribadi yang disetujui.
-- Tautan Instagram, GitHub, email, serta unduhan resume.
+- Tautan LinkedIn, GitHub, email, serta unduhan CV bahasa Indonesia dan Inggris.
 - Mendukung preferensi reduced motion.
+
+## Studi kasus data
+- [Customer Experience Analytics — Digi bank bjb](https://github.com/Abysmaa/skripsi-bank-bjb), dengan ringkasan hasil, metodologi, batasan, dan dashboard Streamlit.
+- [Analisis Kemiskinan Kabupaten/Kota](https://github.com/Abysmaa/analisis_n_visualisasi_kemiskinan), dengan pembersihan data, korelasi Spearman, dan dashboard.
+- [Sistem Persediaan dan Permintaan Material](https://github.com/Abysmaa/Persediaan-Material), studi kasus simulasi SQL Server, laporan mutasi stok, dan ekspor Excel.
 
 ## Menjalankan secara lokal
 
@@ -36,6 +41,7 @@ assets/
   abigeil-avatar.png
   profile.jpg
   Resume_Abiyu.pdf
+  Resume_Abiyu_EN.pdf
   event-lari/
   game-dev/
   persediaan-material/

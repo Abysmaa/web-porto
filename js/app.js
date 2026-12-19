@@ -1,6 +1,6 @@
 (function(){
   var tabs=document.querySelectorAll(".tabs button");
-  var rows=document.querySelectorAll(".rows details");
+  var rows=document.querySelectorAll(".rows > details[data-tags]");
   var themeButton=document.querySelector(".theme-toggle");
   var themeLabel=document.getElementById("theme-label");
   var progressBar=document.getElementById("scroll-progress-bar");
@@ -72,14 +72,14 @@
     tabs.forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.mode===m))});
     var visible=0;
     rows.forEach(function(r){
-      r.hidden=m!=="all"&&r.dataset.tags.indexOf(m)===-1;
+      r.hidden=m!=="all"&&r.dataset.tags.split(/\s+/).indexOf(m)===-1;
       if(!r.hidden){visible++}
     });
     document.getElementById("filter-status").textContent=m==="all"?"Semua proyek ditampilkan":visible+" proyek ditampilkan";
   }
 
   tabs.forEach(function(b){b.addEventListener("click",function(){set(b.dataset.mode)})});
-  set("all");
+  set("data");
 
   function setTheme(isDark){
     document.documentElement.dataset.theme=isDark?"dark":"light";
