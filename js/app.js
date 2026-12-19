@@ -79,6 +79,9 @@
   }
 
   tabs.forEach(function(b){b.addEventListener("click",function(){set(b.dataset.mode)})});
+  document.querySelectorAll("[data-project-filter]").forEach(function(link){
+    link.addEventListener("click",function(){set(link.dataset.projectFilter)});
+  });
   set("data");
 
   function setTheme(isDark){
